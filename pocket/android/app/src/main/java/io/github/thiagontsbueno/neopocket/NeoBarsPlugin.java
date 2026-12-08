@@ -1,4 +1,4 @@
-package com.hughhowey.neopocket;
+package io.github.thiagontsbueno.neopocket;
 
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;

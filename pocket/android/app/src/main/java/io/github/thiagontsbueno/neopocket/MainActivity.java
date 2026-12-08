@@ -1,4 +1,4 @@
-package com.hughhowey.neopocket;
+package io.github.thiagontsbueno.neopocket;
 
 import android.content.Intent;
 import android.content.res.Configuration;
