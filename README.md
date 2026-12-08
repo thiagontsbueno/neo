@@ -98,7 +98,7 @@ NEO speaks English, French, Spanish, Portuguese, German, Italian, Dutch, Polish,
 Requires [Node.js](https://nodejs.org).
 
 ```
-git clone https://github.com/hughhowey/neo.git
+git clone https://github.com/thiagontsbueno/neo.git
 cd neo
 npm install
 npm start

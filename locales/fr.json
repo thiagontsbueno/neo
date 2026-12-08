@@ -507,7 +507,7 @@
   "Placeholders": "Repères",
   "Plain Text (.txt)": "Texte brut (.txt)",
   "platform.openai.com → API keys": "platform.openai.com → API keys",
-  "Please report this at github.com/hughhowey/neo/issues:": "Merci de signaler ce problème sur github.com/hughhowey/neo/issues :",
+  "Please report this at github.com/thiagontsbueno/neo/issues:": "Merci de signaler ce problème sur github.com/thiagontsbueno/neo/issues :",
   "Plotter": "Architecte",
   "Pocket can see the NEO Library folder but Android is blocking it from reading files that other apps (like Syncthing) created.": "Pocket voit le dossier de la bibliothèque NEO, mais Android l’empêche de lire les fichiers créés par d’autres apps (comme Syncthing).",
   "Pocket couldn't open its NEO Library folder. Force-quit and reopen the app; if it keeps happening, check that iCloud Drive is signed in (Settings → your name → iCloud), or turn it off so Pocket keeps books on the iPad itself.": "Pocket n’a pas pu ouvrir son dossier de bibliothèque NEO. Forcez la fermeture de l’app et rouvrez-la ; si le problème persiste, vérifiez que vous êtes connecté à iCloud Drive (Réglages → votre nom → iCloud), ou désactivez-le pour que Pocket garde les livres sur l’iPad lui-même.",
